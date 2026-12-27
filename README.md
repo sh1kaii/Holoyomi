@@ -1,69 +1,43 @@
-# Holoyomi Desktop — Rust + Tauri v2 (Windows)
+# Holoyomi
 
-**Holoyomi Desktop** is a lightweight, zero-setup Windows desktop app for real-time **Japanese ↔ English** VTuber translation and interactive Japanese learning — built with **Rust + Tauri v2 + React**.
+A free Windows desktop app to help you follow Japanese VTuber streams and learn Japanese while you watch. An unofficial fan project, not affiliated with hololive or COVER Corporation.
 
-## Repository Structure
+> **Status: work in progress.** Live captions and translation are not working yet. There is no release to download.
 
-```text
-Holoyomi/
-├── app/                     # Active Tauri v2 desktop app (Rust + Vite React/TS)
-│   ├── src/                 # Dual-window UI (Overlay + Study Vault Companion)
-│   └── src-tauri/           # Native Rust backend (SQLite vault, lexicon, Jisho, captions, WASAPI/Whisper)
-├── legacy/
-│   ├── extension/           # Archived MV3 browser extension prototype
-│   └── ...                  # Archived 2025 PyQt5 + VLC + Vosk prototype
-└── README.md
+## Goal
+
+- Japanese and English captions over your stream, processed on your own PC
+- No required API keys or paid services
+- A Study Vault for saving words, with Anki export
+- A click-through overlay that stays out of the way
+
+Speaker colors are planned for after the first alpha.
+
+## What’s in this repo
+
+| Folder | Contents |
+| --- | --- |
+| `app/` | The new desktop app (Tauri v2, Rust, React, TypeScript). Unfinished. |
+| `legacy/` | Earlier Python and browser extension prototypes, kept for reference. |
+
+## Running it (developers)
+
+To preview the interface only, with [Node.js](https://nodejs.org) installed:
+
 ```
-
-## Key Features
-
-- **Dual-Window UX with `Translate ↔ Learn` Mode Toggle** (`Alt+Shift+M` global hotkey):
-  - **Translate Mode (YouTube-Native):** Translucent dark glass (`rgba(15, 15, 15, 0.85)` + blur), crisp white EN text + subtle JP line, auto-hides toolbar & drag grip unless hovered.
-  - **Learn Mode (Duolingo-Inspired):** Clickable Japanese words with **furigana** and color-coded tappable chips (**slang**, **vtuber**, **stream**, **grammar**, **vocab**) + tactile Word Explainer Card.
-- **Zero-Setup & Lightweight:**
-  - Embedded 91-entry offline VTuber slang & grammar dictionary (`app/src-tauri/assets/vtuber_dictionary.json`).
-  - Jisho.org lookup fallback cached locally in SQLite.
-  - Free zero-key translation routed through Rust `reqwest` (no WebView CORS errors).
-  - Lazy first-use Whisper GGML model downloader (writes `.download` temp file with Range resume + progress events — never bloats the installer).
-- **Study Vault (SQLite):**
-  - Save words with stream context sentences, personal notes, source URLs & timestamps.
-  - Daily streak counter (`🔥`) & saved-today pill.
-  - Built-in **Stream Recap** quiz & **Anki-friendly CSV export**.
-- **Archive / VOD Scanner:**
-  - Paste any YouTube video/live/clip URL → fetches Japanese captions via Rust first, lets you click any word to learn/save or send any cue straight to the floating overlay.
-- **Native Audio & Local Whisper Module Boundaries:**
-  - `audio/`: Windows WASAPI loopback interface + pure-Rust stereo-to-mono & 16 kHz resampler (feature-gated behind `--features audio-capture`).
-  - `stt/`: Caption fetcher + clean `whisper-rs` boundary (feature-gated behind `--features local-whisper`).
-
-## Windows Prerequisites (First-Time Setup)
-
-1. **Node.js** (already installed: `v24.20.0`) + **WebView2** (built into Windows 10/11).
-2. **Rust toolchain (`rustup`):**
-   ```powershell
-   winget install Rustlang.Rustup
-   ```
-3. **Visual Studio C++ Build Tools (MSVC linker required for Rust/Tauri on Windows):**
-   ```powershell
-   winget install Microsoft.VisualStudio.2022.BuildTools --override "--quiet --wait --add Microsoft.VisualStudio.Workload.VCTools --includeRecommended"
-   ```
-   *(Restart your terminal after installing so `cargo` and `cl.exe` are on `PATH`.)*
-
-## Run & Build
-
-Note: All `npm` scripts invoke `node ./node_modules/...` directly so builds work cleanly even inside folders containing `&` (`E:\Game & Projects\Holoyomi`).
-
-```powershell
-cd "E:\Game & Projects\Holoyomi\app"
+cd app
 npm install
-
-# Frontend unit tests & production build (works even before Rust is installed)
-npm test
-npm run build
-
-# Native Rust unit tests & desktop app launch (requires Rust + MSVC Build Tools)
-cargo test --manifest-path src-tauri\Cargo.toml
-npm run tauri -- dev
-
-# Build compact Windows installer (NSIS / MSI)
-npm run tauri -- build
+npm run dev
 ```
+
+The native app also needs Rust, Visual Studio C++ Build Tools and CMake. The native build has not been verified yet.
+
+## Known limitations
+
+- Windows only
+- Exclusive fullscreen will not show the overlay; use borderless or windowed mode
+- Local speech recognition can make mistakes or invent text
+
+## Credits
+
+The feel of the planned overlay is inspired by [Overlayrical](https://github.com/procht-dev/overlayrical). No code or designs from it are intended to be used.
