@@ -37,7 +37,3 @@ The native app also needs Rust, Visual Studio C++ Build Tools and CMake. The nat
 - Windows only
 - Exclusive fullscreen will not show the overlay; use borderless or windowed mode
 - Local speech recognition can make mistakes or invent text
-
-## Credits
-
-The feel of the planned overlay is inspired by [Overlayrical](https://github.com/procht-dev/overlayrical). No code or designs from it are intended to be used.
