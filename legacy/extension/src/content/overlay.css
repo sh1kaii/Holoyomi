@@ -1,0 +1,313 @@
+/* Visually hide YouTube's raw caption box while keeping its DOM alive for observation */
+.html5-video-player.holoyomi-hide-native-cc .ytp-caption-window-container {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+#holoyomi-overlay-root {
+  position: absolute;
+  left: 50%;
+  bottom: 8%;
+  transform: translateX(-50%);
+  z-index: 60;
+  max-width: 86%;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  user-select: none;
+  font-family: "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", "Noto Sans JP", sans-serif;
+}
+
+#holoyomi-overlay-root.holoyomi-hidden {
+  display: none !important;
+}
+
+#holoyomi-overlay-root.holoyomi-custom-pos {
+  transform: none;
+}
+
+.holoyomi-pill {
+  pointer-events: auto;
+  cursor: grab;
+  padding: 9px 16px;
+  border-radius: 12px;
+  background: rgba(14, 18, 36, 0.68);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.42);
+  text-align: center;
+  line-height: 1.42;
+  transition: opacity 0.18s ease, background-color 0.18s ease;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.holoyomi-pill:active {
+  cursor: grabbing;
+}
+
+.holoyomi-pill.holoyomi-empty {
+  display: none;
+}
+
+.holoyomi-line {
+  margin: 0;
+  color: rgba(255, 255, 255, 1);
+  text-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.94),
+    1px 1px 0 rgba(0, 0, 0, 0.85),
+    -1px 1px 0 rgba(0, 0, 0, 0.85),
+    1px -1px 0 rgba(0, 0, 0, 0.85),
+    -1px -1px 0 rgba(0, 0, 0, 0.85);
+}
+
+.holoyomi-line-primary {
+  font-weight: 700;
+  font-size: var(--holoyomi-font-size, 22px);
+}
+
+.holoyomi-line-secondary {
+  font-weight: 500;
+  font-size: calc(var(--holoyomi-font-size, 22px) * 0.82);
+  opacity: 0.92;
+  margin-top: 3px;
+}
+
+.holoyomi-pill.holoyomi-interim .holoyomi-line-primary {
+  opacity: 0.82;
+}
+
+/* Interactive clickable Japanese words */
+.holoyomi-token {
+  display: inline;
+  padding: 0 1px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.holoyomi-token:hover {
+  background: rgba(0, 229, 190, 0.28);
+  color: #fff;
+}
+
+.holoyomi-token.holoyomi-slang {
+  text-decoration: underline wavy #ffe600;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1.5px;
+  color: #fff7b2;
+}
+
+.holoyomi-token.holoyomi-slang:hover {
+  background: rgba(255, 230, 0, 0.25);
+}
+
+.holoyomi-token.holoyomi-active {
+  background: rgba(0, 229, 190, 0.4);
+}
+
+/* Inline slang tip chips below the subtitle */
+.holoyomi-slang-bar {
+  pointer-events: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.holoyomi-slang-bar:empty {
+  display: none;
+}
+
+.holoyomi-slang-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 230, 0, 0.42);
+  background: rgba(16, 20, 42, 0.86);
+  color: #ffe600;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
+}
+
+.holoyomi-slang-chip:hover {
+  background: rgba(34, 40, 78, 0.95);
+}
+
+.holoyomi-slang-chip span {
+  color: #e8eeff;
+  font-weight: 500;
+}
+
+/* Floating interactive Word / Slang Explainer Card */
+.holoyomi-card {
+  pointer-events: auto;
+  width: min(360px, 90vw);
+  margin-bottom: 10px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(16, 20, 42, 0.96);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(0, 229, 190, 0.45);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.58);
+  color: #f4f7ff;
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.45;
+  user-select: text;
+}
+
+.holoyomi-card.holoyomi-hidden {
+  display: none !important;
+}
+
+.holoyomi-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.holoyomi-card-word {
+  font-size: 20px;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.15;
+}
+
+.holoyomi-card-reading {
+  font-size: 12px;
+  color: #00e5be;
+  margin-top: 2px;
+}
+
+.holoyomi-card-badges {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.holoyomi-badge {
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: rgba(33, 150, 243, 0.25);
+  border: 1px solid rgba(33, 150, 243, 0.5);
+  color: #90caf9;
+}
+
+.holoyomi-badge.slang,
+.holoyomi-badge.vtuber {
+  background: rgba(255, 230, 0, 0.16);
+  border-color: rgba(255, 230, 0, 0.55);
+  color: #ffe600;
+}
+
+.holoyomi-badge.stream {
+  background: rgba(0, 229, 190, 0.16);
+  border-color: rgba(0, 229, 190, 0.5);
+  color: #00e5be;
+}
+
+.holoyomi-close-btn {
+  border: none;
+  background: transparent;
+  color: #9aa7d4;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 2px 4px;
+}
+
+.holoyomi-close-btn:hover {
+  color: #fff;
+}
+
+.holoyomi-card-meaning {
+  margin: 8px 0 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.holoyomi-card-note {
+  margin: 6px 0 0;
+  padding: 6px 8px;
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #c5d0f5;
+  font-size: 12px;
+}
+
+.holoyomi-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+  gap: 8px;
+}
+
+.holoyomi-save-btn {
+  padding: 5px 12px;
+  border-radius: 7px;
+  border: 1px solid rgba(0, 229, 190, 0.55);
+  background: rgba(0, 229, 190, 0.18);
+  color: #00e5be;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.holoyomi-save-btn:hover {
+  background: rgba(0, 229, 190, 0.3);
+}
+
+.holoyomi-save-btn.saved {
+  background: rgba(255, 230, 0, 0.18);
+  border-color: rgba(255, 230, 0, 0.55);
+  color: #ffe600;
+}
+
+.holoyomi-card-hint {
+  font-size: 10.5px;
+  color: #8291c4;
+}
+
+.holoyomi-error {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #ffd54f;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95);
+}
+
+.holoyomi-status-chip {
+  pointer-events: none;
+  margin-bottom: 5px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(14, 18, 36, 0.78);
+  border: 1px solid rgba(0, 255, 204, 0.35);
+  color: #00ffcc;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+#holoyomi-overlay-root:hover .holoyomi-status-chip {
+  opacity: 0.94;
+}

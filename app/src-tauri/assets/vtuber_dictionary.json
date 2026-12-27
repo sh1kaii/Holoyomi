@@ -1,0 +1,836 @@
+[
+  {
+    "surface": "草",
+    "reading": "くさ",
+    "romaji": "kusa",
+    "meaning": "LOL / hilarious (\"grass\")",
+    "category": "slang",
+    "note": "From 笑う → w → www, which looks like a patch of grass (草). Spamming 草 in chat means something is super funny.",
+    "aliases": [
+      "www",
+      "ｗｗｗ",
+      "w"
+    ]
+  },
+  {
+    "surface": "てぇてぇ",
+    "reading": "てぇてぇ",
+    "romaji": "teetee",
+    "meaning": "Precious / wholesome / cute pairing",
+    "category": "vtuber",
+    "note": "Slang pronunciation of 尊い (toutoi). Used when VTubers have a heartwarming, sweet, or ship-worthy moment.",
+    "aliases": [
+      "尊い",
+      "とうとい"
+    ]
+  },
+  {
+    "surface": "助かる",
+    "reading": "たすかる",
+    "romaji": "tasukaru",
+    "meaning": "Bless / saved my life / thank goodness",
+    "category": "vtuber",
+    "note": "Often said as \"[Name]助かる\" (TSKR) whenever a VTuber says something cute, cool, or satisfying—it \"heals\" chat.",
+    "jlpt": "N3"
+  },
+  {
+    "surface": "ぽんこつ",
+    "reading": "ぽんこつ",
+    "romaji": "ponkotsu",
+    "meaning": "Clumsy / endearing airhead (\"pon\")",
+    "category": "vtuber",
+    "note": "Affectionate term for a lovable mess-up, forgetting to unmute, or accidentally spoiling something on stream.",
+    "aliases": [
+      "ポンコツ",
+      "ポン",
+      "ぽん"
+    ]
+  },
+  {
+    "surface": "ガチ恋",
+    "reading": "がちこい",
+    "romaji": "gachikoi",
+    "meaning": "Genuinely falling for / serious crush on a streamer",
+    "category": "vtuber",
+    "note": "From ガチ (for real) + 恋 (love). Chat often jokes about \"gachikoi distance\" when a VTuber whispers or speaks intimately."
+  },
+  {
+    "surface": "限界化",
+    "reading": "げんかいか",
+    "romaji": "genkaika",
+    "meaning": "Losing one’s mind from cuteness/hype",
+    "category": "vtuber",
+    "note": "Literally \"reaching one’s limit.\" When someone is so overwhelmed they can only make keyboard-smash noises."
+  },
+  {
+    "surface": "わこつ",
+    "reading": "わこつ",
+    "romaji": "wakotsu",
+    "meaning": "Welcome / thanks for starting the stream!",
+    "category": "stream",
+    "note": "Short for 枠取りお疲れ様 (thanks for opening the stream slot). Classic Japanese livestream greeting."
+  },
+  {
+    "surface": "赤スパ",
+    "reading": "あかすぱ",
+    "romaji": "akasupa",
+    "meaning": "Red Super Chat (top-tier donation)",
+    "category": "vtuber",
+    "note": "Short for 赤いスーパーチャット. VTubers often react dramatically to red super chats!"
+  },
+  {
+    "surface": "スパチャ",
+    "reading": "すぱちゃ",
+    "romaji": "supacha",
+    "meaning": "Super Chat (paid chat message)",
+    "category": "stream",
+    "note": "Japanese abbreviation of Super Chat. Reading them at the end is called スパチャ読み."
+  },
+  {
+    "surface": "推し",
+    "reading": "おし",
+    "romaji": "oshi",
+    "meaning": "Favorite VTuber / person you support",
+    "category": "vtuber",
+    "note": "From 推す (to recommend/push). 最推し = absolute #1 oshi; 箱推し = supporting the whole agency/group."
+  },
+  {
+    "surface": "箱推し",
+    "reading": "はこおし",
+    "romaji": "hakooshi",
+    "meaning": "Fan of the entire group / agency",
+    "category": "vtuber",
+    "note": "箱 (box) refers to the whole group/agency like Hololive or Nijisanji."
+  },
+  {
+    "surface": "最推し",
+    "reading": "さいおし",
+    "romaji": "saioshi",
+    "meaning": "Ultimate #1 favorite oshi",
+    "category": "vtuber"
+  },
+  {
+    "surface": "単推し",
+    "reading": "たんおし",
+    "romaji": "tanoshi",
+    "meaning": "Dedicated to only one oshi",
+    "category": "vtuber"
+  },
+  {
+    "surface": "メン限",
+    "reading": "めんげん",
+    "romaji": "mengen",
+    "meaning": "Members-only stream",
+    "category": "stream",
+    "note": "Short for メンバー限定 (members limited)."
+  },
+  {
+    "surface": "切り抜き",
+    "reading": "きりぬき",
+    "romaji": "kirinuki",
+    "meaning": "Stream clip / highlight video",
+    "category": "stream",
+    "note": "Literally \"cut-out.\" Fan clippers are called 切り抜き師."
+  },
+  {
+    "surface": "アーカイブ",
+    "reading": "あーかいぶ",
+    "romaji": "aakaibu",
+    "meaning": "Stream VOD / archive recording",
+    "category": "stream"
+  },
+  {
+    "surface": "同接",
+    "reading": "どうせつ",
+    "romaji": "dousetsu",
+    "meaning": "Concurrent viewers",
+    "category": "stream",
+    "note": "Short for 同時接続数 (simultaneous connections)."
+  },
+  {
+    "surface": "待機",
+    "reading": "たいき",
+    "romaji": "taiki",
+    "meaning": "Waiting in the stream lobby",
+    "category": "stream",
+    "note": "Viewers type 待機！ before a stream officially starts."
+  },
+  {
+    "surface": "枠",
+    "reading": "わく",
+    "romaji": "waku",
+    "meaning": "Stream slot / broadcast room",
+    "category": "stream",
+    "note": "Also used in compounds like 歌枠 (karaoke stream), 雑談枠 (chatting stream)."
+  },
+  {
+    "surface": "歌枠",
+    "reading": "うたわく",
+    "romaji": "utawaku",
+    "meaning": "Singing / karaoke stream",
+    "category": "stream"
+  },
+  {
+    "surface": "雑談",
+    "reading": "ざつだん",
+    "romaji": "zatsudan",
+    "meaning": "Free-talk / chatting stream",
+    "category": "stream",
+    "jlpt": "N2"
+  },
+  {
+    "surface": "朝活",
+    "reading": "あさかつ",
+    "romaji": "asakatsu",
+    "meaning": "Morning stream / activity",
+    "category": "stream"
+  },
+  {
+    "surface": "ゲリラ",
+    "reading": "げりら",
+    "romaji": "gerira",
+    "meaning": "Unscheduled surprise stream",
+    "category": "stream",
+    "note": "From \"guerrilla\" — started spontaneously with little or no notice."
+  },
+  {
+    "surface": "耐久",
+    "reading": "たいきゅう",
+    "romaji": "taikyuu",
+    "meaning": "Endurance stream (until a goal is met)",
+    "category": "stream",
+    "note": "E.g. 100万人耐久 (streaming until reaching 1M subscribers) or winning a game."
+  },
+  {
+    "surface": "凸待ち",
+    "reading": "とつまち",
+    "romaji": "totsumachi",
+    "meaning": "Call-in stream (waiting for guests)",
+    "category": "vtuber",
+    "note": "Other VTubers drop into a Discord call to chat or celebrate a birthday/anniversary."
+  },
+  {
+    "surface": "コラボ",
+    "reading": "こらぼ",
+    "romaji": "korabo",
+    "meaning": "Collaboration stream",
+    "category": "stream"
+  },
+  {
+    "surface": "配信",
+    "reading": "はいしん",
+    "romaji": "haishin",
+    "meaning": "Livestream / broadcast",
+    "category": "stream",
+    "jlpt": "N2"
+  },
+  {
+    "surface": "初見",
+    "reading": "しょけん",
+    "romaji": "shoken",
+    "meaning": "First-time viewer (or blind playthrough)",
+    "category": "stream",
+    "note": "Say 初見です when watching a streamer for the first time! For games, it means playing blind."
+  },
+  {
+    "surface": "案件",
+    "reading": "あんけん",
+    "romaji": "anken",
+    "meaning": "Sponsored stream / brand deal",
+    "category": "stream"
+  },
+  {
+    "surface": "概要欄",
+    "reading": "がいようらん",
+    "romaji": "gaiyouran",
+    "meaning": "Video description box",
+    "category": "stream"
+  },
+  {
+    "surface": "高評価",
+    "reading": "こうひょうか",
+    "romaji": "kouhyouka",
+    "meaning": "Like button / thumbs up",
+    "category": "stream"
+  },
+  {
+    "surface": "チャンネル登録",
+    "reading": "ちゃんねるとうろく",
+    "romaji": "channeru touroku",
+    "meaning": "Subscribe to the channel",
+    "category": "stream"
+  },
+  {
+    "surface": "音割れ",
+    "reading": "おとわれ",
+    "romaji": "otoware",
+    "meaning": "Audio clipping / mic peaking",
+    "category": "stream"
+  },
+  {
+    "surface": "ラグい",
+    "reading": "らぐい",
+    "romaji": "ragui",
+    "meaning": "Laggy",
+    "category": "slang",
+    "note": "Made by turning the English loanword \"lag\" into a Japanese い-adjective!"
+  },
+  {
+    "surface": "マジ",
+    "reading": "まじ",
+    "romaji": "maji",
+    "meaning": "Seriously / for real",
+    "category": "slang",
+    "note": "Super common casual word. マジで？ = \"For real?!\"",
+    "aliases": [
+      "まじ",
+      "マジで"
+    ]
+  },
+  {
+    "surface": "ヤバい",
+    "reading": "やばい",
+    "romaji": "yabai",
+    "meaning": "Crazy / awesome / awful (context-dependent)",
+    "category": "slang",
+    "note": "Literally the Swiss-army knife of Japanese slang: can mean terrible, insane, delicious, or amazing depending on tone.",
+    "aliases": [
+      "やばい",
+      "やべえ",
+      "やべぇ",
+      "ヤバ"
+    ]
+  },
+  {
+    "surface": "エモい",
+    "reading": "えもい",
+    "romaji": "emoi",
+    "meaning": "Emotional / nostalgic / moving",
+    "category": "slang",
+    "note": "From English \"emotional.\" Often used for nostalgic songs or touching stream endings."
+  },
+  {
+    "surface": "優勝",
+    "reading": "ゆうしょう",
+    "romaji": "yuushou",
+    "meaning": "Peak win / totally nailed it",
+    "category": "slang",
+    "note": "Literally \"championship victory,\" used jokingly for anything amazing (like a tasty meal or funny comeback).",
+    "jlpt": "N3"
+  },
+  {
+    "surface": "それな",
+    "reading": "それな",
+    "romaji": "sorena",
+    "meaning": "So true / facts / I feel that",
+    "category": "slang",
+    "note": "Casual agreement—like saying \"that part!\" or \"real!\""
+  },
+  {
+    "surface": "神",
+    "reading": "かみ",
+    "romaji": "kami",
+    "meaning": "God-tier / legendary",
+    "category": "slang",
+    "note": "Used as a prefix too: 神回 (legendary stream), 神曲 (god-tier song), 神対応 (amazing fan service).",
+    "jlpt": "N4"
+  },
+  {
+    "surface": "神回",
+    "reading": "かみかい",
+    "romaji": "kamikai",
+    "meaning": "Legendary / god-tier episode or stream",
+    "category": "stream"
+  },
+  {
+    "surface": "虚無",
+    "reading": "きょむ",
+    "romaji": "kyomu",
+    "meaning": "Empty void / deadpan / dead-inside",
+    "category": "slang",
+    "note": "Often describes a hilarious blank stare or monotonous grinding in a game."
+  },
+  {
+    "surface": "沼",
+    "reading": "ぬま",
+    "romaji": "numa",
+    "meaning": "Rabbit hole / deep obsession (\"swamp\")",
+    "category": "slang",
+    "note": "Falling into the VTuber rabbit hole = Vtuberの沼にハマる."
+  },
+  {
+    "surface": "ガチ",
+    "reading": "がち",
+    "romaji": "gachi",
+    "meaning": "Legit / for real / tryhard",
+    "category": "slang",
+    "aliases": [
+      "がち"
+    ]
+  },
+  {
+    "surface": "めっちゃ",
+    "reading": "めっちゃ",
+    "romaji": "meccha",
+    "meaning": "Super / really / hella",
+    "category": "slang",
+    "note": "Originally Kansai dialect, now used everywhere in casual Japanese instead of とても."
+  },
+  {
+    "surface": "ワンチャン",
+    "reading": "わんちゃん",
+    "romaji": "wanchan",
+    "meaning": "Maybe there’s a chance (\"one chance\")",
+    "category": "slang",
+    "note": "Super common in gaming streams when trying a risky play."
+  },
+  {
+    "surface": "どんまい",
+    "reading": "どんまい",
+    "romaji": "donmai",
+    "meaning": "Don’t worry about it / nice try",
+    "category": "slang",
+    "note": "From English \"don’t mind.\" Very encouraging in collabs.",
+    "aliases": [
+      "ドンマイ"
+    ]
+  },
+  {
+    "surface": "ナイス",
+    "reading": "ないす",
+    "romaji": "naisu",
+    "meaning": "Nice!",
+    "category": "stream",
+    "note": "Chat often says ナイス〜 or ナイパ (nice super chat!)."
+  },
+  {
+    "surface": "きたー",
+    "reading": "きたー",
+    "romaji": "kitaa",
+    "meaning": "Here it comes! / Let’s go!",
+    "category": "slang",
+    "note": "Extended form of 来た (came). Famous internet hype cheer.",
+    "aliases": [
+      "キター",
+      "キタ"
+    ]
+  },
+  {
+    "surface": "無理",
+    "reading": "むり",
+    "romaji": "muri",
+    "meaning": "Impossible / I can’t (handle it)",
+    "category": "expression",
+    "note": "In casual speech, often means \"that’s too funny/cute/scary for me!\"",
+    "jlpt": "N4"
+  },
+  {
+    "surface": "わかる",
+    "reading": "わかる",
+    "romaji": "wakaru",
+    "meaning": "I get it / relatable / same",
+    "category": "expression",
+    "note": "Often stretched as わかる〜 or わかりみ (deep relatability).",
+    "jlpt": "N5"
+  },
+  {
+    "surface": "さすが",
+    "reading": "さすが",
+    "romaji": "sasuga",
+    "meaning": "As expected of... / impressive!",
+    "category": "expression",
+    "note": "Huge compliment when a streamer pulls off something skillful or classic.",
+    "jlpt": "N3"
+  },
+  {
+    "surface": "まさか",
+    "reading": "まさか",
+    "romaji": "masaka",
+    "meaning": "No way! / Don’t tell me...",
+    "category": "expression",
+    "jlpt": "N3"
+  },
+  {
+    "surface": "確かに",
+    "reading": "たしかに",
+    "romaji": "tashikani",
+    "meaning": "True / fair point / actually yeah",
+    "category": "expression",
+    "jlpt": "N3"
+  },
+  {
+    "surface": "とりあえず",
+    "reading": "とりあえず",
+    "romaji": "toriaezu",
+    "meaning": "For now / first of all",
+    "category": "expression",
+    "jlpt": "N3"
+  },
+  {
+    "surface": "せーの",
+    "reading": "せーの",
+    "romaji": "se-no",
+    "meaning": "Ready, set... (cue to go together)",
+    "category": "expression",
+    "note": "Used right before counting down or syncing in collabs."
+  },
+  {
+    "surface": "お疲れ様",
+    "reading": "おつかれさま",
+    "romaji": "otsukaresama",
+    "meaning": "Good work / thanks for your hard work",
+    "category": "expression",
+    "note": "Essential end-of-stream phrase! Often shortened to おつかれ / おつ〜 or mixed with the streamer’s name.",
+    "aliases": [
+      "お疲れ",
+      "おつかれ",
+      "おつかれさま",
+      "お疲れ様でした"
+    ],
+    "jlpt": "N4"
+  },
+  {
+    "surface": "ありがとう",
+    "reading": "ありがとう",
+    "romaji": "arigatou",
+    "meaning": "Thank you",
+    "category": "vocab",
+    "note": "Polite form: ありがとうございます. Casual hype form: あざす / あざます.",
+    "aliases": [
+      "ありがとうございます",
+      "あざす",
+      "あざます"
+    ],
+    "jlpt": "N5"
+  },
+  {
+    "surface": "こんにちは",
+    "reading": "こんにちは",
+    "romaji": "konnichiwa",
+    "meaning": "Hello / good afternoon",
+    "category": "vocab",
+    "note": "Streamers often blend their name into it (like こんぺこ, こんるし, etc.)!",
+    "jlpt": "N5"
+  },
+  {
+    "surface": "こんばんは",
+    "reading": "こんばんは",
+    "romaji": "konbanwa",
+    "meaning": "Good evening",
+    "category": "vocab",
+    "jlpt": "N5"
+  },
+  {
+    "surface": "おはよう",
+    "reading": "おはよう",
+    "romaji": "ohayou",
+    "meaning": "Good morning",
+    "category": "vocab",
+    "jlpt": "N5"
+  },
+  {
+    "surface": "おやすみ",
+    "reading": "おやすみ",
+    "romaji": "oyasumi",
+    "meaning": "Good night",
+    "category": "vocab",
+    "note": "Said at the end of late-night streams. Polite: おやすみなさい.",
+    "aliases": [
+      "おやすみなさい"
+    ],
+    "jlpt": "N5"
+  },
+  {
+    "surface": "よろしく",
+    "reading": "よろしく",
+    "romaji": "yoroshiku",
+    "meaning": "Nice to meet you / please take care of me",
+    "category": "expression",
+    "note": "Super versatile: said when starting a stream, meeting someone, or beginning a collab game.",
+    "aliases": [
+      "よろしくお願いします",
+      "よろしくね"
+    ],
+    "jlpt": "N5"
+  },
+  {
+    "surface": "ごめん",
+    "reading": "ごめん",
+    "romaji": "gomen",
+    "meaning": "Sorry (casual)",
+    "category": "vocab",
+    "aliases": [
+      "ごめんなさい",
+      "すみません"
+    ],
+    "jlpt": "N5"
+  },
+  {
+    "surface": "待って",
+    "reading": "まって",
+    "romaji": "matte",
+    "meaning": "Wait! / Hold on!",
+    "category": "expression",
+    "note": "Often shouted in panic or laughter: 待って待って！(Wait, hold on!)",
+    "aliases": [
+      "ちょっと待って"
+    ],
+    "jlpt": "N5"
+  },
+  {
+    "surface": "大丈夫",
+    "reading": "だいじょうぶ",
+    "romaji": "daijoubu",
+    "meaning": "It’s okay / I’m fine / all good",
+    "category": "vocab",
+    "jlpt": "N5"
+  },
+  {
+    "surface": "本当",
+    "reading": "ほんとう",
+    "romaji": "hontou",
+    "meaning": "Really / true",
+    "category": "vocab",
+    "note": "Casual spoken form drops the u: ほんと / ホント.",
+    "aliases": [
+      "本当に",
+      "ほんと",
+      "ホント"
+    ],
+    "jlpt": "N5"
+  },
+  {
+    "surface": "かわいい",
+    "reading": "かわいい",
+    "romaji": "kawaii",
+    "meaning": "Cute / adorable",
+    "category": "vocab",
+    "aliases": [
+      "可愛い",
+      "かわよ"
+    ],
+    "jlpt": "N5"
+  },
+  {
+    "surface": "すごい",
+    "reading": "すごい",
+    "romaji": "sugoi",
+    "meaning": "Amazing / awesome",
+    "category": "vocab",
+    "note": "Casual forms: すげー / すっごい.",
+    "aliases": [
+      "すげー",
+      "すっごい",
+      "凄い"
+    ],
+    "jlpt": "N5"
+  },
+  {
+    "surface": "みんな",
+    "reading": "みんな",
+    "romaji": "minna",
+    "meaning": "Everyone / chat",
+    "category": "vocab",
+    "note": "VTubers constantly address viewers as みんな (everyone).",
+    "aliases": [
+      "皆さん",
+      "みなさん"
+    ],
+    "jlpt": "N5"
+  },
+  {
+    "surface": "今日",
+    "reading": "きょう",
+    "romaji": "kyou",
+    "meaning": "Today",
+    "category": "vocab",
+    "jlpt": "N5"
+  },
+  {
+    "surface": "明日",
+    "reading": "あした",
+    "romaji": "ashita",
+    "meaning": "Tomorrow",
+    "category": "vocab",
+    "jlpt": "N5"
+  },
+  {
+    "surface": "楽しい",
+    "reading": "たのしい",
+    "romaji": "tanoshii",
+    "meaning": "Fun / enjoyable",
+    "category": "vocab",
+    "jlpt": "N5"
+  },
+  {
+    "surface": "嬉しい",
+    "reading": "うれしい",
+    "romaji": "ureshii",
+    "meaning": "Happy / glad",
+    "category": "vocab",
+    "jlpt": "N5"
+  },
+  {
+    "surface": "怖い",
+    "reading": "こわい",
+    "romaji": "kowai",
+    "meaning": "Scary / frightened",
+    "category": "vocab",
+    "note": "Guaranteed to appear on horror game streams!",
+    "jlpt": "N5"
+  },
+  {
+    "surface": "最高",
+    "reading": "さいこう",
+    "romaji": "saikou",
+    "meaning": "The best / peak",
+    "category": "vocab",
+    "jlpt": "N3"
+  },
+  {
+    "surface": "絶対",
+    "reading": "ぜったい",
+    "romaji": "zettai",
+    "meaning": "Definitely / absolutely",
+    "category": "vocab",
+    "jlpt": "N3"
+  },
+  {
+    "surface": "全然",
+    "reading": "ぜんぜん",
+    "romaji": "zenzen",
+    "meaning": "Not at all (with negative) / totally (slang)",
+    "category": "vocab",
+    "jlpt": "N5"
+  },
+  {
+    "surface": "やっぱり",
+    "reading": "やっぱり",
+    "romaji": "yappari",
+    "meaning": "I knew it / as I thought",
+    "category": "expression",
+    "note": "Super common filler/reaction word. Casual shortened form: やっぱ.",
+    "aliases": [
+      "やっぱ"
+    ],
+    "jlpt": "N4"
+  },
+  {
+    "surface": "なるほど",
+    "reading": "なるほど",
+    "romaji": "naruhodo",
+    "meaning": "I see / that makes sense",
+    "category": "expression",
+    "jlpt": "N4"
+  },
+  {
+    "surface": "ちなみに",
+    "reading": "ちなみに",
+    "romaji": "chinamini",
+    "meaning": "By the way / incidentally",
+    "category": "expression",
+    "jlpt": "N2"
+  },
+  {
+    "surface": "すぎて",
+    "reading": "すぎて",
+    "romaji": "sugite",
+    "meaning": "too much / so ... that",
+    "category": "grammar",
+    "note": "Attach to verb stems or adjectives: てぇてぇすぎて = \"so wholesome I can’t handle it!\"",
+    "jlpt": "N4",
+    "aliases": [
+      "すぎた",
+      "すぎる",
+      "過ぎる"
+    ]
+  },
+  {
+    "surface": "ちゃう",
+    "reading": "ちゃう",
+    "romaji": "chau",
+    "meaning": "end up doing (casual 〜てしまう)",
+    "category": "grammar",
+    "note": "Super common casual contraction in streams! E.g. 笑っちゃう = \"I end up laughing.\"",
+    "jlpt": "N3",
+    "aliases": [
+      "ちゃった",
+      "じゃう",
+      "じゃった"
+    ]
+  },
+  {
+    "surface": "ってば",
+    "reading": "ってば",
+    "romaji": "tteba",
+    "meaning": "I told you! / come on!",
+    "category": "grammar",
+    "note": "Adds playful exasperation or emphasis."
+  },
+  {
+    "surface": "かも",
+    "reading": "かも",
+    "romaji": "kamo",
+    "meaning": "maybe / might (short for かもしれない)",
+    "category": "grammar",
+    "note": "Streamers almost always drop しれない and just say かも！",
+    "jlpt": "N4",
+    "aliases": [
+      "かもしれない"
+    ]
+  },
+  {
+    "surface": "のに",
+    "reading": "のに",
+    "romaji": "noni",
+    "meaning": "even though / despite",
+    "category": "grammar",
+    "note": "Often carries surprise, frustration, or regret.",
+    "jlpt": "N4"
+  },
+  {
+    "surface": "から",
+    "reading": "から",
+    "romaji": "kara",
+    "meaning": "because / from",
+    "category": "grammar",
+    "jlpt": "N5"
+  },
+  {
+    "surface": "けど",
+    "reading": "けど",
+    "romaji": "kedo",
+    "meaning": "but / though (softens sentences)",
+    "category": "grammar",
+    "note": "Often left trailing at the end of a sentence to sound softer or open-ended.",
+    "jlpt": "N5",
+    "aliases": [
+      "だけど"
+    ]
+  },
+  {
+    "surface": "って",
+    "reading": "って",
+    "romaji": "tte",
+    "meaning": "quoting / \"they say\" / casual topic marker",
+    "category": "grammar",
+    "note": "Replaces と or は in fast spoken Japanese.",
+    "jlpt": "N4"
+  },
+  {
+    "surface": "だよ",
+    "reading": "だよ",
+    "romaji": "dayo",
+    "meaning": "it is! (friendly assertion)",
+    "category": "grammar",
+    "jlpt": "N5"
+  },
+  {
+    "surface": "だね",
+    "reading": "だね",
+    "romaji": "dane",
+    "meaning": "right? / isn’t it? (seeking agreement)",
+    "category": "grammar",
+    "jlpt": "N5"
+  }
+]

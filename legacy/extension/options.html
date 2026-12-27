@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Holoyomi — Vocab Deck &amp; Settings</title>
+    <link rel="stylesheet" href="/src/options/options.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="page-header">
+        <div class="brand">
+          <span class="brand-mark">HY</span>
+          <div>
+            <h1>Holoyomi</h1>
+            <p>Zero-setup JP ↔ EN YouTube subtitles, VTuber slang coach &amp; vocabulary deck</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <span id="save-toast" class="save-toast">Saved</span>
+          <button id="save-btn" class="btn primary">Save Settings</button>
+        </div>
+      </header>
+
+      <div class="grid">
+        <!-- Vocab Deck Card -->
+        <section class="card full-width">
+          <div class="card-header-row">
+            <div>
+              <h2>★ My Saved Japanese Words (<span id="deck-count">0</span>)</h2>
+              <p class="hint">Click any word on a YouTube subtitle to see its reading, slang meaning, and save it here.</p>
+            </div>
+            <div class="deck-actions">
+              <button id="start-quiz-btn" class="btn secondary">Practice Flashcards</button>
+              <button id="export-csv-btn" class="btn secondary">Export Anki CSV</button>
+            </div>
+          </div>
+
+          <div id="flashcard-panel" class="flashcard-panel hidden">
+            <div id="flashcard" class="flashcard" title="Click to flip">
+              <div id="fc-front" class="fc-front"></div>
+              <div id="fc-back" class="fc-back hidden"></div>
+            </div>
+            <div class="fc-controls">
+              <span id="fc-progress" class="hint">1 / 1</span>
+              <button id="fc-flip-btn" class="btn secondary">Flip Card</button>
+              <button id="fc-next-btn" class="btn primary">Next Word</button>
+              <button id="fc-close-btn" class="btn secondary">Close</button>
+            </div>
+          </div>
+
+          <div id="vocab-list" class="vocab-list"></div>
+        </section>
+
+        <!-- Zero-Setup Learning Card -->
+        <section class="card">
+          <h2>1. Automatic Learning Mode (Zero Setup)</h2>
+          <p class="hint">Works right out of the box with <strong>no API keys</strong> on YouTube videos &amp; live streams that provide captions, plus instant offline VTuber slang explanations.</p>
+
+          <label class="field">
+            <span>Capture Mode</span>
+            <select id="capture-mode">
+              <option value="auto-captions">Auto-Translate YouTube Captions (No API key needed)</option>
+              <option value="live-audio">Live Tab Audio Transcription (Optional BYOK for captionless streams)</option>
+            </select>
+          </label>
+
+          <div class="checkbox-stack">
+            <label class="checkbox-field">
+              <input id="auto-translate-enabled" type="checkbox" />
+              <span>Auto-translate captions automatically on YouTube</span>
+            </label>
+            <label class="checkbox-field">
+              <input id="auto-enable-cc" type="checkbox" />
+              <span>Auto-enable YouTube CC when available</span>
+            </label>
+            <label class="checkbox-field">
+              <input id="hide-native-cc" type="checkbox" />
+              <span>Hide raw YouTube caption box behind Holoyomi</span>
+            </label>
+            <label class="checkbox-field">
+              <input id="highlight-slang" type="checkbox" />
+              <span>Underline VTuber &amp; streamer slang in subtitles</span>
+            </label>
+            <label class="checkbox-field">
+              <input id="show-slang-tips" type="checkbox" />
+              <span>Show quick slang tip chips below subtitles</span>
+            </label>
+            <label class="checkbox-field">
+              <input id="auto-pause-inspect" type="checkbox" />
+              <span>Pause video automatically while inspecting a word</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Quick Appearance Card -->
+        <section class="card">
+          <h2>2. Subtitle Style &amp; Live Preview</h2>
+          <div class="preview-stage">
+            <div id="preview-overlay" class="preview-overlay">
+              <div id="preview-chip" class="preview-chip">HOLOYOMI • AUTO LEARN • JP → EN</div>
+              <div id="preview-pill" class="preview-pill">
+                <p id="preview-line-a" class="preview-line primary">That moment was so wholesome LOL!</p>
+                <p id="preview-line-b" class="preview-line secondary">
+                  今の<span class="slang-demo">てぇてぇ</span>すぎた<span class="slang-demo">草</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="appearance-grid">
+            <label class="field">
+              <span>Default Direction</span>
+              <select id="default-direction">
+                <option value="ja-en">JP → EN</option>
+                <option value="en-ja">EN → JA</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Display Mode</span>
+              <select id="default-display-mode">
+                <option value="bilingual">Bilingual (Both lines)</option>
+                <option value="translated">Translated Only</option>
+                <option value="original">Original Only</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Font Size: <strong id="font-size-val">22px</strong></span>
+              <input id="font-size" type="range" min="14" max="44" step="1" />
+            </label>
+            <label class="field">
+              <span>Background Opacity: <strong id="bg-opacity-val">68%</strong></span>
+              <input id="bg-opacity" type="range" min="0" max="95" step="5" />
+            </label>
+            <label class="field">
+              <span>Text Opacity: <strong id="text-opacity-val">100%</strong></span>
+              <input id="text-opacity" type="range" min="30" max="100" step="5" />
+            </label>
+            <label class="field">
+              <span>Bottom Offset: <strong id="bottom-offset-val">8%</strong></span>
+              <input id="bottom-offset" type="range" min="2" max="35" step="1" />
+            </label>
+            <label class="field">
+              <span>Max Width: <strong id="max-width-val">86%</strong></span>
+              <input id="max-width" type="range" min="40" max="96" step="2" />
+            </label>
+            <div class="checkbox-stack">
+              <label class="checkbox-field">
+                <input id="swap-order" type="checkbox" />
+                <span>Show translation on top</span>
+              </label>
+              <label class="checkbox-field">
+                <input id="show-chip" type="checkbox" />
+                <span>Show status chip on hover</span>
+              </label>
+            </div>
+          </div>
+        </section>
+
+        <!-- Optional Advanced BYOK Card (Collapsed by default) -->
+        <section class="card full-width">
+          <details id="advanced-details">
+            <summary class="advanced-summary">
+              <span>Advanced (Optional): Custom Translation &amp; Live Audio API Keys</span>
+              <small>Not required for Auto Learn Mode</small>
+            </summary>
+
+            <div class="advanced-grid">
+              <div class="sub-panel">
+                <h3>Translation Engine</h3>
+                <label class="field">
+                  <span>Translator Provider</span>
+                  <select id="translator-provider">
+                    <option value="free">Built-in Auto Free (No API key — default)</option>
+                    <option value="deepl">DeepL API v2 (Optional key)</option>
+                    <option value="gemini">Google Gemini (Optional key)</option>
+                    <option value="openai">OpenAI-Compatible Chat API (Optional key)</option>
+                  </select>
+                </label>
+
+                <div id="tr-deepl-fields" class="hidden stack">
+                  <label class="field">
+                    <span>DeepL API Key</span>
+                    <input id="deepl-key" type="password" placeholder="xxxx:fx" autocomplete="off" />
+                  </label>
+                </div>
+
+                <div id="tr-gemini-fields" class="hidden stack">
+                  <label class="field">
+                    <span>Gemini API Key</span>
+                    <input id="gemini-key" type="password" placeholder="AIza..." autocomplete="off" />
+                  </label>
+                  <label class="field">
+                    <span>Model</span>
+                    <input id="gemini-model" type="text" placeholder="gemini-2.5-flash" />
+                  </label>
+                </div>
+
+                <div id="tr-openai-fields" class="hidden stack">
+                  <label class="field">
+                    <span>API Key</span>
+                    <input id="openai-tr-key" type="password" placeholder="sk-..." autocomplete="off" />
+                  </label>
+                  <label class="field">
+                    <span>Base URL</span>
+                    <input id="openai-tr-base" type="text" placeholder="https://api.openai.com/v1" />
+                  </label>
+                  <label class="field">
+                    <span>Model</span>
+                    <input id="openai-tr-model" type="text" placeholder="gpt-4o-mini" />
+                  </label>
+                </div>
+
+                <label class="field">
+                  <span>VTuber Style / Glossary Hint (LLM providers)</span>
+                  <textarea id="vtuber-hint" rows="2"></textarea>
+                </label>
+
+                <div class="test-row">
+                  <button id="test-tr-btn" class="btn secondary">Test Translation</button>
+                  <span id="test-tr-result" class="test-result"></span>
+                </div>
+              </div>
+
+              <div class="sub-panel">
+                <h3>Live Audio STT (for captionless streams)</h3>
+                <label class="field">
+                  <span>STT Provider</span>
+                  <select id="stt-provider">
+                    <option value="deepgram">Deepgram Streaming WebSocket</option>
+                    <option value="openai">OpenAI Whisper API (Chunked WAV)</option>
+                  </select>
+                </label>
+
+                <div id="stt-deepgram-fields" class="stack">
+                  <label class="field">
+                    <span>Deepgram API Key</span>
+                    <input id="deepgram-key" type="password" placeholder="Enter Deepgram key" autocomplete="off" />
+                  </label>
+                  <label class="field">
+                    <span>Model</span>
+                    <select id="deepgram-model">
+                      <option value="nova-3">nova-3</option>
+                      <option value="nova-2">nova-2</option>
+                    </select>
+                  </label>
+                  <label class="checkbox-field">
+                    <input id="translate-interim" type="checkbox" />
+                    <span>Translate interim text</span>
+                  </label>
+                </div>
+
+                <div id="stt-openai-fields" class="hidden stack">
+                  <label class="field">
+                    <span>OpenAI STT API Key</span>
+                    <input id="openai-stt-key" type="password" placeholder="sk-..." autocomplete="off" />
+                  </label>
+                  <label class="field">
+                    <span>Base URL</span>
+                    <input id="openai-stt-base" type="text" placeholder="https://api.openai.com/v1" />
+                  </label>
+                  <div class="row">
+                    <label class="field">
+                      <span>Model</span>
+                      <input id="openai-stt-model" type="text" placeholder="whisper-1" />
+                    </label>
+                    <label class="field">
+                      <span>Chunk (sec)</span>
+                      <input id="openai-stt-chunk" type="number" min="2" max="8" step="1" />
+                    </label>
+                  </div>
+                </div>
+
+                <div class="test-row">
+                  <button id="test-stt-btn" class="btn secondary">Test STT Key</button>
+                  <span id="test-stt-result" class="test-result"></span>
+                </div>
+              </div>
+            </div>
+          </details>
+        </section>
+
+        <!-- Shortcuts Card -->
+        <section class="card full-width">
+          <h2>Keyboard Shortcuts</h2>
+          <div class="shortcuts">
+            <div><kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>H</kbd> — Show / Hide overlay</div>
+            <div><kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> — Swap direction (JP → EN / EN → JA)</div>
+            <div><kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>L</kbd> — Toggle Live Audio capture</div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script type="module" src="/src/options/options.ts"></script>
+  </body>
+</html>

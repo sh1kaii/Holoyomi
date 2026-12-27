@@ -1,0 +1,19 @@
+{
+  "name": "holoyomi-extension",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Lightweight real-time JP <-> EN translation overlay extension for YouTube VTuber streams.",
+  "type": "module",
+  "scripts": {
+    "build": "node ./node_modules/typescript/bin/tsc --noEmit && node ./node_modules/vite/bin/vite.js build && node ./node_modules/vite/bin/vite.js build --config vite.content.config.ts",
+    "build:fast": "node ./node_modules/vite/bin/vite.js build && node ./node_modules/vite/bin/vite.js build --config vite.content.config.ts",
+    "typecheck": "node ./node_modules/typescript/bin/tsc --noEmit",
+    "test": "node --experimental-strip-types --test src/__tests__/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.312",
+    "@types/node": "^22.13.0",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0"
+  }
+}

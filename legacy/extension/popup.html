@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Holoyomi</title>
+    <link rel="stylesheet" href="/src/popup/popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header class="header">
+        <div class="brand">
+          <span class="brand-mark">HY</span>
+          <div>
+            <h1 class="brand-title">HOLOYOMI</h1>
+            <p class="brand-sub">Auto Translate &amp; Learn Japanese</p>
+          </div>
+        </div>
+        <button id="open-options-btn" class="icon-btn" title="Vocab Deck &amp; Settings">⚙</button>
+      </header>
+
+      <section class="status-card">
+        <span id="status-dot" class="status-dot live"></span>
+        <div class="status-text">
+          <strong id="status-label">Auto Learn Ready</strong>
+          <span id="status-detail">Open any YouTube video — no API key needed</span>
+        </div>
+      </section>
+
+      <button id="toggle-main-btn" class="primary-btn">
+        Auto-Translate: ON
+      </button>
+
+      <div id="warning-banner" class="warning-banner hidden"></div>
+
+      <section class="control-group">
+        <label class="group-label">Direction</label>
+        <div class="segmented" id="direction-group">
+          <button data-value="ja-en" class="seg-btn active">JP → EN</button>
+          <button data-value="en-ja" class="seg-btn">EN → JA</button>
+        </div>
+      </section>
+
+      <section class="control-group">
+        <label class="group-label">Display Mode</label>
+        <div class="segmented" id="display-mode-group">
+          <button data-value="bilingual" class="seg-btn active">Bilingual</button>
+          <button data-value="translated" class="seg-btn">Translated</button>
+          <button data-value="original" class="seg-btn">Original</button>
+        </div>
+      </section>
+
+      <section class="mini-toggles">
+        <label class="chip-toggle">
+          <input id="slang-toggle" type="checkbox" />
+          <span>Highlight VTuber slang</span>
+        </label>
+        <label class="chip-toggle">
+          <input id="autopause-toggle" type="checkbox" />
+          <span>Auto-pause on word click</span>
+        </label>
+      </section>
+
+      <button id="open-deck-btn" class="deck-btn">
+        <span>★ My Saved Words</span>
+        <strong id="vocab-count">0</strong>
+      </button>
+
+      <footer class="footer">
+        <button id="toggle-overlay-btn" class="ghost-btn">Hide Overlay</button>
+        <button id="reset-pos-btn" class="ghost-btn">Reset Position</button>
+      </footer>
+    </main>
+
+    <script type="module" src="/src/popup/popup.ts"></script>
+  </body>
+</html>
